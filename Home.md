@@ -4,7 +4,7 @@ Finally I've decided to look into building up my connections on LinkedIn. I join
 
 My bio page is supposed to be at [http://www.CraneSoftwrights.com/bio/gkholman.htm](http://www.CraneSoftwrights.com/bio/linkedin-git-bio.htm), so I won't copy that information here. You can see the latest at your convenience. For some status updates, please see below.  I say "supposed to be" because one never knows when the site will be retired because the company has been retired.  As part of our disaster planning, all of our free books and developer resources are now available at https://CraneSoftwrights.github.io or https://github.com/CraneSoftwrights if necessary. But until the site is shut down for whatever reason, you can simply use [http://www.CraneSoftwrights.com](http://www.CraneSoftwrights.com/links/linkedin-git-info.htm) to find everything.
 
-This page is more along the LinkedIn style of "what am I up to and what do I want to get up to?", though I have recently started posting to my Google+ account and I have published articles through LinkedIn.
+This page is more along the LinkedIn style of "what am I up to and what do I want to get up to?", though I have recently started posting to my Google+ account and I have published essays at https://www.linkedin.com/today/author/gkholman?trk=pprof-feed on LinkedIn.
 
 Finally, thank you for considering being connected to me on LinkedIn! My LinkedIn profile can be found at: G. Ken Holman.
 
