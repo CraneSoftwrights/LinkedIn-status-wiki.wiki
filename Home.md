@@ -1,4 +1,4 @@
-_The description fields on LinkedIn are too limited to share what I want to share! So this is my supplement to LinkedIn_
+_The description fields on LinkedIn are too limited to share what I want to share! So this is my supplement to LinkedIn (moved from Crane's web site to here as part of our disaster planning)_
 
 Finally I've decided to look into building up my connections on LinkedIn. I joined LinkedIn in February 2004 and until recently I've only been accepting connections rather than initiating them. Some exciting things are happening at Crane, so I decided to invest time in LinkedIn to help spread the word.
 
