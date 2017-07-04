@@ -132,3 +132,5 @@ http://goUBL.com is a commercial ecosystem of companies interested in supporting
 Earlier this year I managed to get some radio and television press regarding Tradeshift and UBL, which was exciting! Please let me know if you have any questions regarding training or Tradeshift or UBL in general.
 
 Did you hear I finally resigned all of my JTC 1 volunteer responsibilities? After 22 years of working in various subcommittees of JTC 1 I decided to step away from it all to free up some time. And it reduces my expenses since I'm now retired. I'm still keeping up with my OASIS responsibilities and my TC154 Canadian chairmanship, but just not all the JTC 1 work. Now that my focus is moving towards e-commerce rather than publishing, it makes sense to make this change. And it is consistent with my work at Tradeshift and goUBL.com. Even some former publishing customers are talking with me regarding some commerce issues they are facing. It has been very interesting to change my focus from publishing to commerce, while still sticking to my strong suits of XML and XSLT/XQuery.
+
+![Crane logo](http://CraneSoftwrights.com/links/crane-git-linked-80x65.gif)
