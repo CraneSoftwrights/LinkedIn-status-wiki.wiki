@@ -18,11 +18,15 @@ Finally, thank you for considering being connected to me on LinkedIn! My LinkedI
 
 It has been a great run!
 
-_Edit: well, I never say "never" ... I will always consider interesting opportunities._
+_Edit: well, I never say "never" ... I will always consider interesting work or global speaking opportunities._
 
 p.s. I've halted all book revisions and training material development. What exists is still available for license by others.
 
 ---
+
+**Updated: October 25, 2017**
+
+I've just completed a mini speaking tour in Europe at the Exchange Summit conference in Barcelona and the TC434 Public Conference in Brussels.  See https://www.linkedin.com/feed/update/urn:li:activity:6326457683230683136 for some fun pictures of me on stage (though I don't promise to colour my hair again in the future!).  In Barcelona I received one new invitation to speak in Europe and in Brussels I received two new invitations to speak in Europe.  If these pan out then I will be making the trip across the pond far more often than of late!
 
 **Updated: July 1, 2017**
 
