@@ -4,7 +4,7 @@ My bio page is supposed to be at [http://www.CraneSoftwrights.com/bio/gkholman.h
 
 This page is more along the LinkedIn style of "what am I up to and what do I want to get up to?", though I have recently started posting to my Google+ account and I have published essays at https://www.linkedin.com/today/author/gkholman?trk=pprof-feed on LinkedIn.
 
-Finally, thank you for considering being connected to me on LinkedIn! My LinkedIn profile can be found at: G. Ken Holman.
+Finally, thank you for considering being connected to me on LinkedIn! My LinkedIn profile can be found at: https://www.linkedin.com/in/gkholman/ G. Ken Holman.
 
 . . . . . . . . . . . . Ken
 
