@@ -16,7 +16,7 @@ Finally, thank you for considering being connected to me on LinkedIn! My LinkedI
 
 It has been a great run!
 
-_Edit: well, I never say "never" ... I will always consider interesting work or global speaking opportunities (I am proud of how my presentations are well-received by audiences; see https://www.linkedin.com/feed/update/urn:li:activity:6326457683230683136 for some fun pictures of me on stage (though I don't promise to colour my hair again in the future!).)._
+_Edit: well, I never say "never" ... I will always consider interesting work or global speaking opportunities (I am proud of how my presentations are well-received by audiences; see https://www.linkedin.com/feed/update/urn:li:activity:6326457683230683136 for some fun pictures of me on stage, though I don't promise to colour my hair again in the future!)._
 
 p.s. I've halted all book revisions and training material development. What exists is still available for license by others.
 
