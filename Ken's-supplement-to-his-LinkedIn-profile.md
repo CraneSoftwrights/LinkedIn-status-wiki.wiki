@@ -22,6 +22,10 @@ p.s. I've halted all book revisions and training material development. What exis
 
 ---
 
+**Updated: December 29, 2017**
+
+Big plans in the new year!  I've just bought my tickets to return to Africa for the month of June 2018.  I will be volunteering in the mornings as a math tutor at a Maasai girls' school and in the afternoons as a math tutor at the community centre to be a math tutor for anyone in the village (high school or college students).  I fly out June 2 and return July 1.  It has been over 40 years since I've done high school mathematics, so I am a bit daunted.  The NGO is http://projecTEMBO.org and when I asked them the best time for someone to help, they told me June (I had hoped it would be during the Canadian winter!).  While my trip is neither funded nor tax-charitable, the organization itself is a registered charity and can always use more money to help more girls and to maintain the community centre.  If you are looking for somewhere where you can donate to help, please consider http://projecTEMBO.org ... Canadian donations are tax deductible.
+
 **Updated: October 25, 2017**
 
 I've just completed a mini speaking tour in Europe at the Exchange Summit conference in Barcelona and the TC434 Public Conference in Brussels (https://www.linkedin.com/feed/update/urn:li:activity:6326457683230683136).  In Barcelona I received one new invitation to speak in Europe and in Brussels I received two new invitations to speak in Europe.  If these pan out then I will be making the trip across the pond far more often than of late!
