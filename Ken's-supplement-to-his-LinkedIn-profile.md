@@ -22,6 +22,10 @@ p.s. I've halted all book revisions and training material development. What exis
 
 ---
 
+**Updated: May 24, 2018**
+
+It has been a busier spring 2018 than I expected.  And more exciting!  I am now the "documents and standards advisor" to the http://BBILLER.com project and the team there have been very receptive to my contributions.  And I've been able to talk about the project at forums around the world (Australia, Canada, Europe).  Check out my essays for a couple of my presentations.  More of our work on the project will become public some time after my return from Africa (I leave in less than a week).  And I've also taken on the co-editor position for the new ISO standard ISO/IEC 15944-15 regarding distributed business transaction repositories, which has been very interesting.  It is my plan to be demonstrating BBILLER to be an implementation of a distributed business transaction repository.  But all of this goes on hold for me (not for my colleagues) next week for a month while I delve into the complexities of high-school mathematics.
+
 **Updated: December 29, 2017**
 
 Big plans in the new year!  I've just bought my tickets to return to Africa for the month of June 2018.  I will be volunteering in the mornings as a math tutor at a Maasai girls' school and in the afternoons as a math tutor at the community centre for anyone in the village (high school or college students).  I fly out June 2 and return July 1.  It has been over 40 years since I've done high school mathematics, so I am a bit daunted.  The NGO is http://projecTEMBO.org and when I asked them the best time for someone to help, they told me June (I had hoped it would be during the Canadian winter!).  While my trip is neither funded nor tax-charitable, the organization itself is a registered charity and can always use more money to help more girls and to maintain the community centre.  If you are looking for somewhere where you can donate to help, please consider http://projecTEMBO.org ... Canadian donations are tax deductible.
