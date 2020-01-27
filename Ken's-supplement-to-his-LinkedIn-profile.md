@@ -2,7 +2,7 @@ _The description fields on LinkedIn are too limited to share what I want to shar
 
 My bio page is supposed to be at [http://www.CraneSoftwrights.com/bio/gkholman.htm](http://www.CraneSoftwrights.com/bio/linkedin-git-bio.htm), so I won't copy that information here. You can see the latest at your convenience. For some status updates, please see below.  I say "supposed to be" because one never knows when the site will be retired because the company has been retired.  As part of our disaster planning, all of our free books and developer resources are now available at https://CraneSoftwrights.github.io or https://github.com/CraneSoftwrights if necessary. But until the site is shut down for whatever reason, you can simply use [http://www.CraneSoftwrights.com](http://www.CraneSoftwrights.com/links/linkedin-git-info.htm) to find everything.
 
-This page is more along the LinkedIn style of "what am I up to and what do I want to get up to?", though I have recently started posting to my Google+ account and I have published essays at https://www.linkedin.com/today/author/gkholman on LinkedIn.
+This page is more along the LinkedIn style of "what am I up to and what do I want to get up to?" and I have published essays at https://www.linkedin.com/today/author/gkholman on LinkedIn.
 
 Finally, thank you for considering being connected to me on LinkedIn! My LinkedIn profile can be found at: https://www.linkedin.com/in/gkholman/ G. Ken Holman.
 
@@ -16,15 +16,31 @@ Finally, thank you for considering being connected to me on LinkedIn! My LinkedI
 
 It has been a great run!
 
-_Edit: well, I never say "never" ... I will always consider interesting work or global speaking opportunities (I am proud of how my presentations are well-received by audiences; see https://www.linkedin.com/feed/update/urn:li:activity:6326457683230683136 for some fun pictures of me on stage, though I don't promise to colour my hair again in the future!)._
+_Edit: well, I never say "never" ... I will always consider interesting work or global speaking opportunities (I am proud of how my presentations are well-received by audiences; see https://www.linkedin.com/feed/update/urn:li:activity:6326457683230683136 for some fun pictures of me on stage, though I don't promise to colour my hair again in the future! Edit: But I did! https://www.linkedin.com/posts/gkholman_excs19-activity-6592927119221809153-jxeo and likely will do so again based on how well it is received)._
 
-p.s. I've halted all book revisions and training material development. What exists is still available for license by others.
+p.s. I've halted all book revisions and training material development.
 
 ---
 
+**Updated: January 27, 2020**
+
+Almost two years since my last update to this page. I should try harder to maintain this information.
+
+The focus of BBILLER has moved on to an exciting concept of moving money through crypto using http://cryptoATM.global which is an area to which I don't have the chops to contribute. I hope Stephen does well with it. But I still talk with people and at conferences (most recently Singapore last November) about the Open-edi Distributed Business Transaction Repository (OeDBTR) ISO/IEC 15944-21 and how useful it is as a single record of truth for business transactions.
+
+Meanwhile, I have stepped down from all my ISO, IEC, and CEFACT work https://www.linkedin.com/posts/gkholman_i-know-it-is-just-a-piece-of-paper-but-i-activity-6588488402268676097-feoU and I'm in the slow process of divesting my OASIS responsibilities to my new co-chair Kenneth Bengtsson. I'm delighted how my committee colleagues have been taking up the slack I've been giving out in my own contributions.
+
+I'm very proud of the accomplishments of the startup team of http://SetareSolutions.com and my contribution of XSLT/XSL-FO formatting stylesheets for the rendering of international standards documents. The team, led by David Ratcliffe, has been producing world-class results for an ever-growing clientele. I'm delighted to be an advisor in my part time to this burgeoning effort.
+
+Just yesterday I confirmed my return this year to East Africa for my fifth trip to the http://projecTEMBO.org location in Longido, Tanzania. For the third year in a row I will be spending the month of June offering tutorial assistance in high-school mathematics and English comprehension. It is something I very much look forward to every time and I hope it will continue.
+
+In other volunteer work, I continue to run courier missions for the Brian Denniston Bone Marrow Society Ottawa Chapter, transporting human tissue across international borders (typically blood and bone marrow). This is very rewarding on a personal level.
+
+Other than that, I am enjoying my retirement by preaching the use of open standards and open solutions to audiences who are willing to listen to what I have to say. I'm landing short-term gigs doing so to help pay for my volunteer work.
+
 **Updated: May 24, 2018**
 
-It has been a busier spring 2018 than I expected.  And more exciting!  I am now the "documents and standards advisor" to the http://BBILLER.com project and the team there have been very receptive to my contributions.  And I've been able to talk about the project at forums around the world (Australia, Canada, Europe, and the US).  And I did colour my hair green once again for the conference in Miami!  Check out my essays for a couple of my presentations.  More of our work on the project will become public some time after my return from Africa https://www.linkedin.com/pulse/headed-back-africa-volunteer-all-june-2018-ken-holman/ (I leave in less than a week).  And I've also taken on the co-editor position for the new ISO standard ISO/IEC 15944-15 regarding distributed business transaction repositories, which has been very interesting.  It is my plan to be demonstrating BBILLER to be an implementation of a distributed business transaction repository.  But all of this goes on hold for me (not for my colleagues) next week for a month while I delve into the complexities of high-school mathematics.
+It has been a busier spring 2018 than I expected.  And more exciting!  I am now the "documents and standards advisor" to the http://BBILLER.com project and the team there have been very receptive to my contributions.  And I've been able to talk about the project at forums around the world (Australia, Canada, Europe, and the US).  And I did colour my hair green once again for the conference in Miami!  Check out my essays for a couple of my presentations.  More of our work on the project will become public some time after my return from Africa https://www.linkedin.com/pulse/headed-back-africa-volunteer-all-june-2018-ken-holman/ (I leave in less than a week).  And I've also taken on the co-editor position for the new ISO standard ISO/IEC 15944-21 (formerly ISO/IEC 15944-15) regarding distributed business transaction repositories, which has been very interesting.  It is my plan to be demonstrating BBILLER to be an implementation of a distributed business transaction repository.  But all of this goes on hold for me (not for my colleagues) next week for a month while I delve into the complexities of high-school mathematics.
 
 **Updated: December 29, 2017**
 
