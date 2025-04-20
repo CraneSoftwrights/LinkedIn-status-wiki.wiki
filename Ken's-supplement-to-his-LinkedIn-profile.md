@@ -9,8 +9,25 @@ Finally, thank you for considering being connected to me on LinkedIn! My LinkedI
 . . . . . . . . . . . . Ken
 
 ---
+**Updated: April 20, 2025**
 
-**My immediate interests in finding revenue work**
+Ouch! Five years between updates. But, then again, nothing really is new professionally so there isn't very much to be updated.
+
+I remain no longer interested in finding new revenue work. Life is too busy! Three grandchildren now and lots of volunteer travel.
+
+I've resumed volunteering for [https://projectembo.org](https://projectembo.org), traveling to Africa.
+
+I remain active in OASIS standardization, traveling to face-to-face meetings.
+
+I remain active in the blood courier programme, traveling to donation centres and research centres around the world.
+
+I remain busy supporting and guiding [https://RealtaOnline.com](https://RealtaOnline.com) with my XML, XSLT, and XSL-FO expertise, and my burgeoning practical application of NISO-STS for standards. I am proud of the product our team has created. I am looking forward to working in this team for a long time to come.
+
+If anything changes I will try to remember to update this status page!
+
+---
+
+**My immediate interests in finding revenue work...**
 
 ... have ended. My focus now is on volunteer work in standards committees and keeping a couple of long-time clients happy with piecemeal consulting. I'll continue to develop free resources related to my standards work, and I'm funding that with the "donation" business model (please see link at the right).
 
